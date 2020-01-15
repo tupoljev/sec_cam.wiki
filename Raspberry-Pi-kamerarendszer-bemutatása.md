@@ -1,7 +1,7 @@
 # Raspberry Pi mint megfigyelő kamerarendszer projekt
 A projekthez szükséges _hardvert_ internetről rendeltük meg. _Szoftvernek_ a **raspbiant** választottuk a Pi-hez. Az asztali gépen, amin a projekt készül, **Linux** operációs rendszer fut szóval a választás adott volt. A Pi netkábel segítségével jut internethez. A **Python 3** programnyelvet használjuk, hogy egy müködő biztonsági kamerát tudjunk készíteni a **Raspberry**-ből.
 
-Hogy működő kapcsolatot tudjunk létesíteni a gép és az eszköz között, írni kellett 1-1 python programot. Egyiket
+Hogy működő kapcsolatot tudjunk létesíteni a gép és az eszköz között, írni kellett 1-1 python scriptet. Egyiket
 a gépen - ez lesz a **szerver** -, másikat - a **kliens**t- a Pi-n kell futtatni.
 Először csak kezdetlegesen csak írtuk meg a programokat, hogy a kapcsolat létrejöjjön. Ehhez szükség volt a **Pillow**, ill. a **matplotlib modulok** utólagos telepítésére szerver oldalról.
 
