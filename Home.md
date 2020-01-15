@@ -5,8 +5,8 @@ Hogy működő kapcsolatot tudjunk létesíteni a gép és az eszköz között, 
 a gépen - ez lesz a **szerver** -, másikat - a **kliens**t- a Pi-n kell futtatni.
 Először csak kezdetlegesen csak írtuk meg a programokat, hogy a kapcsolat létrejöjjön. Ehhez szükség volt a **Pillow**, ill. a **matplotlib modulok** utólagos telepítésére szerver oldalról.
 
-A **szerver** indításkor létrehoz egy **socketet**, amelyre később a kliens tud csatlakozni. Miután ez megtörtént, fogadja folyamatosan a képek forráskódját byteokban. A Pillow és matplotlib modulok segítenek a megjelenítésben. Előbbi képeket "nyit" meg, utóbbi pedig a kirajzolást segíti.
+A **szerver** indításkor létrehoz egy **socketet**, amelyre később a kliens tud csatlakozni. Miután ez megtörtént, fogadja folyamatosan a képek forráskódját byteokban. A Pillow és matplotlib modulok segítenek a megjelenítésben. Előbbi képeket "nyit" meg, utóbbi pedig a kirajzolást és a képek mentését teszi lehetővé.
 
-A kliens semmi egyebet nem csinál csatlakozás után, minthogy létrehoz egy Picamera objektumot és ennek segítségével végzi el a műveleteit.
-Alapból 640x480 felbontású képet küld és vertikálisan tükröz, hogy könnyebben lehessen szemléltetni a kamera működését. Egy új io.Bytes objektum létrehozása is történik inicializáláskor, amely abban segít, hogy a folyamatosan továbbküldött fényképek forráskódját byte-okká alakítsuk. Ezt a szerver fogja majd magának fogadás után visszaalakítani.
+A **kliens** semmi egyebet nem csinál csatlakozás után, minthogy létrehoz egy _Picamera_ objektumot és ennek segítségével végzi el a műveleteit.
+Alapból 640x480 felbontású képet küld és vertikálisan tükröz, hogy könnyebben lehessen szemléltetni a kamera működését. Egy új _io.Bytes_ objektum létrehozása is történik inicializáláskor, amely abban segít, hogy a folyamatosan továbbküldött fényképek forráskódját byte-okká alakítsuk. Ezt a szerver fogja majd magának fogadás után visszaalakítani.
 Elrejtettünk egy rejtett időzítőt is, amellyel meg lehet adni, mennyi ideig küldjön képet a kamera a szervernek. (Ezt a részt kikommenteltük)
